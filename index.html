@@ -2798,6 +2798,7 @@ const showreel =
       id: "showreel",
       platform: config.showreelPlatform || "aparat",
       videoId: config.showreel,
+      vimeoHash: config.showreelHash || "",
       title: {
         fa: "شو‌ریل بهمن کیانی آزاد",
         en: "Bahman Kiani Azad — Showreel"
@@ -3601,6 +3602,24 @@ function sourceURL(project,embed = false) {
 
   }
 
+  if (project.platform === "vimeo") {
+
+    const hash = project.vimeoHash
+      ? "h=" + encodeURIComponent(project.vimeoHash)
+      : "";
+
+    return embed
+      ? "https://player.vimeo.com/video/" +
+        id + "?autoplay=1&dnt=1" +
+        (hash ? "&" + hash : "")
+
+      : "https://vimeo.com/" + id +
+        (project.vimeoHash
+          ? "/" + encodeURIComponent(project.vimeoHash)
+          : "");
+
+  }
+
   return embed
     ? "https://www.aparat.com/video/video/embed/videohash/" +
       id + "/vt/frame"
@@ -3656,7 +3675,9 @@ function loadVideo(project) {
   const platform =
     project.platform === "youtube"
       ? "YouTube"
-      : text("آپارات","Aparat");
+      : project.platform === "vimeo"
+        ? "Vimeo"
+        : text("آپارات","Aparat");
 
   $("directVideo").textContent =
     text("تماشا در ","Watch on ") +
