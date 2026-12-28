@@ -114,6 +114,70 @@ var SAMPLES = [
 
     }
 
+  },
+
+  {
+
+    id: "aliof-tattoo",
+
+    published: true,
+
+    featured: false,
+
+    platform: "vimeo",
+
+    videoId: "1258275100",
+
+    title: {
+
+      fa: "تیزر Aliof.Tattoo",
+
+      en: "Aliof Tattoo Teaser"
+
+    },
+
+    category: {
+
+      fa: "تیزر تبلیغاتی",
+
+      en: "Promo Teaser"
+
+    },
+
+    type: "commercial",
+
+    poster: "assets/images/aliof-tattoo.webp",
+
+    ratio: "9/16",
+
+    year: "1405",
+
+    duration: "00:25",
+
+    client: {
+
+      fa: "",
+
+      en: ""
+
+    },
+
+    role: {
+
+      fa: "",
+
+      en: ""
+
+    },
+
+    description: {
+
+      fa: "",
+
+      en: ""
+
+    }
+
   }
 
 ];
