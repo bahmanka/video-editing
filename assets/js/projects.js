@@ -58,7 +58,7 @@ var SAMPLES = [
 
     published: true,
 
-    featured: true,
+    featured: false,
 
     platform: "aparat",
 

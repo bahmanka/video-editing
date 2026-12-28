@@ -2763,7 +2763,6 @@ const projects = rawProjects.filter(project => {
 
 const featured =
   projects.find(project => project.featured) ||
-  projects[0] ||
   null;
 
 let language = "fa";
@@ -2807,7 +2806,7 @@ const showreel =
     }
   : null;
 
-const heroVideo = showreel || featured;
+const heroVideo = showreel || featured || projects[0] || null;
 
 /* ==========================================
    02. LOGO
