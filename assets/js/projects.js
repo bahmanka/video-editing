@@ -23,6 +23,8 @@ var SITE = {
 
   showreelPlatform: "aparat",
 
+  showreelHash: "",
+
   home: "https://bahmanka.github.io/",
 
   artwork: "https://bahmanka.github.io/artwork/"
@@ -36,10 +38,14 @@ var SITE = {
    برای اضافه کردن پروژه جدید، یک بخش دیگر مشابه
    پروژه همزیست به این آرایه اضافه کن.
 
-   platform: aparat / youtube
+   platform: aparat / youtube / vimeo
    ratio: 16/9 / 9/16 / 1/1 / 4/3
    featured: true / false
    published: true / false
+
+   ویمئو: videoId عدد ویدیو است (مثلاً از لینک vimeo.com/123456789).
+   اگر لینک ویدیو هش دارد (مثل vimeo.com/123456789/abcdef)
+   مقدار vimeoHash را هم بگذار. برای ویمئو پوستر را دستی تنظیم کن.
 
    فقط پروژه‌های دارای videoId معتبر نمایش داده می‌شوند.
    ===================================================== */

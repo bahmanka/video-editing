@@ -67,7 +67,7 @@ function openVideo(id,ratio,title,trigger,platform){
   lastBtn=trigger;var r=(ratio||"16/9").split("/"),num=r[0]/(r[1]||1);
   frame.style.aspectRatio=r[0]+"/"+(r[1]||1);frame.style.width="min(94vw,"+(78*num).toFixed(2)+"vh)";
   var f=document.createElement("iframe");
-  f.src=platform==="youtube"?"https://www.youtube-nocookie.com/embed/"+encodeURIComponent(id)+"?autoplay=1&rel=0":"https://www.aparat.com/video/video/embed/videohash/"+encodeURIComponent(id)+"/vt/frame";
+  f.src=platform==="youtube"?"https://www.youtube-nocookie.com/embed/"+encodeURIComponent(id)+"?autoplay=1&rel=0":platform==="vimeo"?"https://player.vimeo.com/video/"+encodeURIComponent(id)+"?autoplay=1&dnt=1":"https://www.aparat.com/video/video/embed/videohash/"+encodeURIComponent(id)+"/vt/frame";
   f.title=title||"Video";f.allowFullscreen=true;f.setAttribute("allow","fullscreen; autoplay; encrypted-media; picture-in-picture");
   frame.appendChild(f);body.classList.add("is-modal-open");lb.showModal();
 }
